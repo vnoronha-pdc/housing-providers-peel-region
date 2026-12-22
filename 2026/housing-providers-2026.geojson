@@ -1,0 +1,4009 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6172603,
+                    43.5222112
+                ]
+            },
+            "properties": {
+                "Name": "Wawel Villa - Turtle Creek Manor",
+                "Ward": 2,
+                "BuildingType": "Apt",
+                "YearBuilt": "1995",
+                "OccupancyType": "Family",
+                "HalfAddress": "1510 Lakeshore Rd. W, L5J 4T4",
+                "Phone": "905 823 3650",
+                "Councillor ": "C. Tom Ellard",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "1510 Lakeshore Rd. W, L5J 4T4, Mississauga",
+                "Latitude": 43.5222112,
+                "Longitude": -79.6172603,
+                "@id": "71427ba0-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.62139,
+                    43.5132584
+                ]
+            },
+            "properties": {
+                "Name": "Wawel Villa - Clarkson",
+                "Ward": 2,
+                "BuildingType": "Apt",
+                "YearBuilt": "1982",
+                "OccupancyType": "Senior",
+                "HalfAddress": "880 Clarkson Rd. S. L5J 4N4",
+                "Phone": "416 888 4809 (cell)",
+                "Councillor ": "C. Tom Ellard ",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "880 Clarkson Rd. S. L5J 4N4, Mississauga",
+                "Latitude": 43.5132584,
+                "Longitude": -79.62139,
+                "@id": "7142a2b0-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6192775,
+                    43.6149707
+                ]
+            },
+            "properties": {
+                "Name": "Westminster Court",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "1983",
+                "OccupancyType": "Senior",
+                "HalfAddress": "4150 Westminster Pl. L4W 3Z7",
+                "Phone": "905 273 3676",
+                "Councillor ": "C. Chris Fonseca ",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "4150 Westminster Pl. L4W 3Z7, Mississauga",
+                "Latitude": 43.6149707,
+                "Longitude": -79.6192775,
+                "@id": "7142a2b1-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6161234,
+                    43.6155385
+                ]
+            },
+            "properties": {
+                "Name": "Tomken Grove Non-Profit Homes Inc.",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "All",
+                "HalfAddress": "924 Rathburn Rd. E. L4W 4H5",
+                "Phone": "905 273 9508",
+                "Councillor ": "C. Chris Fonseca ",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "924 Rathburn Rd. E. L4W 4H5, Mississauga",
+                "Latitude": 43.6155385,
+                "Longitude": -79.6161234,
+                "@id": "7142a2b2-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.66177010000001,
+                    43.6115235
+                ]
+            },
+            "properties": {
+                "Name": "Coral Place - FCCP",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1993",
+                "OccupancyType": "All",
+                "HalfAddress": "55 Glenn Hawthorne Blvd. L5R 3S6",
+                "Phone": "905 568 5292",
+                "Councillor ": "C. Natalie Hart",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "55 Glenn Hawthorne Blvd. L5R 3S6, Mississauga",
+                "Latitude": 43.6115235,
+                "Longitude": -79.6617701,
+                "@id": "7142a2b3-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6586294,
+                    43.6102658
+                ]
+            },
+            "properties": {
+                "Name": "Cervantes Lions Ct.",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1993",
+                "OccupancyType": "All",
+                "HalfAddress": "20 Strathaven Dr. L5R 3R9",
+                "Phone": "905 507 6919",
+                "Councillor ": "C. Natalie Hart",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "20 Strathaven Dr. L5R 3R9, Mississauga",
+                "Latitude": 43.6102658,
+                "Longitude": -79.6586294,
+                "@id": "7142a2b4-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6509093,
+                    43.6121123
+                ]
+            },
+            "properties": {
+                "Name": "Forum Italia Non-Profit Housing Corp.",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1990",
+                "OccupancyType": "Sen.All",
+                "HalfAddress": "195 Forum Dr. L4Z 3M9",
+                "Phone": "905 502 6003",
+                "Councillor ": "C. Natalie Hart ",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "195 Forum Dr. L4Z 3M9, Mississauga",
+                "Latitude": 43.6121123,
+                "Longitude": -79.6509093,
+                "@id": "7142a2b5-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6493334,
+                    43.6125646
+                ]
+            },
+            "properties": {
+                "Name": "Tinimint Housing Non-Profit Inc.",
+                "Ward": 5,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "All",
+                "HalfAddress": "235 Forum Dr. L4Z 3S2",
+                "Phone": "905 782 4201 (cell)",
+                "Councillor ": "C. Natalie Hart",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "235 Forum Dr. L4Z 3S2, Mississauga",
+                "Latitude": 43.6125646,
+                "Longitude": -79.6493334,
+                "@id": "7142a2b6-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6971881,
+                    43.5879115
+                ]
+            },
+            "properties": {
+                "Name": "Bristol Road Labourers",
+                "Ward": 6,
+                "BuildingType": "Apt,TH",
+                "YearBuilt": "1993",
+                "OccupancyType": "All",
+                "HalfAddress": "1455 Bristol Rd. W. L5V 1W6",
+                "Phone": "905 858 0087",
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "1455 Bristol Rd. W. L5V 1W6, Mississauga",
+                "Latitude": 43.5879115,
+                "Longitude": -79.6971881,
+                "@id": "7142a2b7-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6974081,
+                    43.587486
+                ]
+            },
+            "properties": {
+                "Name": "Bristol Road Labourers",
+                "Ward": 6,
+                "BuildingType": "Apt,TH",
+                "YearBuilt": "1993",
+                "OccupancyType": "All",
+                "HalfAddress": "1475 Bristol Rd. W. L5V 1W6",
+                "Phone": "905 858 0087",
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "1475 Bristol Rd. W. L5V 1W6, Mississauga",
+                "Latitude": 43.587486,
+                "Longitude": -79.6974081,
+                "@id": "7142a2b8-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6830106,
+                    43.5930555
+                ]
+            },
+            "properties": {
+                "Name": "Windsor Hill",
+                "Ward": 6,
+                "BuildingType": "Apt",
+                "YearBuilt": "1994",
+                "OccupancyType": "All",
+                "HalfAddress": "1035 Windsor Hill Blvd. L5V 1Z3",
+                "Phone": "905 782 4201 (cell)",
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "1035 Windsor Hill Blvd. L5V 1Z3, Mississauga",
+                "Latitude": 43.5930555,
+                "Longitude": -79.6830106,
+                "@id": "7142a2b9-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6807308,
+                    43.5831909
+                ]
+            },
+            "properties": {
+                "Name": "Hope Villa Non-Profit Residences",
+                "Ward": 6,
+                "BuildingType": "T/H",
+                "YearBuilt": "1993",
+                "OccupancyType": "All",
+                "HalfAddress": "5040 Fallingbrook Dr. L5V 1Y9",
+                "Phone": "905 820 8669",
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "5040 Fallingbrook Dr. L5V 1Y9, Mississauga",
+                "Latitude": 43.5831909,
+                "Longitude": -79.6807308,
+                "@id": "7142a2ba-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.681322,
+                    43.5806963
+                ]
+            },
+            "properties": {
+                "Name": "Wisma Mega Indah Inc.",
+                "Ward": 6,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "All",
+                "HalfAddress": "1205 Vanrose St. L5V 1W8",
+                "Phone": "905 821 3090",
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "1205 Vanrose St. L5V 1W8, Mississauga",
+                "Latitude": 43.5806963,
+                "Longitude": -79.681322,
+                "@id": "7142a2bb-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6818872,
+                    43.5777644
+                ]
+            },
+            "properties": {
+                "Name": "Aghabi Place",
+                "Ward": 6,
+                "BuildingType": "Apt",
+                "YearBuilt": "1996",
+                "OccupancyType": "All",
+                "HalfAddress": "1255 Vanrose St. L5V 2B2",
+                "Phone": "905 821 7752",
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "1255 Vanrose St. L5V 2B2, Mississauga",
+                "Latitude": 43.5777644,
+                "Longitude": -79.6818872,
+                "@id": "7142a2bc-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6827158,
+                    43.5775772
+                ]
+            },
+            "properties": {
+                "Name": "Camille's Place - Congress of Black Women",
+                "Ward": 6,
+                "BuildingType": "Apt",
+                "YearBuilt": "1995",
+                "OccupancyType": "All",
+                "HalfAddress": "4983 Rathkeale Rd. L5V 2B3",
+                "Phone": "905 819 8880",
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "4983 Rathkeale Rd. L5V 2B3, Mississauga",
+                "Latitude": 43.5775772,
+                "Longitude": -79.6827158,
+                "@id": "7142a2bd-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6420924,
+                    43.55863189999999
+                ]
+            },
+            "properties": {
+                "Name": "Shalimar International Housing Corp. ",
+                "Ward": 6,
+                "BuildingType": "T/H",
+                "YearBuilt": "1996",
+                "OccupancyType": "All",
+                "HalfAddress": "3024 Cedarglen Gate L5C 4S3",
+                "Phone": "905 281 9624",
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "3024 Cedarglen Gate L5C 4S3, Mississauga",
+                "Latitude": 43.5586319,
+                "Longitude": -79.6420924,
+                "@id": "7142a2be-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6224125,
+                    43.576375
+                ]
+            },
+            "properties": {
+                "Name": "Pathways - Arbour Mill",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1994",
+                "OccupancyType": "All",
+                "HalfAddress": "3023 Parkerhill Rd.  L5B 4B3",
+                "Phone": "905 272 2285",
+                "Councillor ": "C. Lucas Alves",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "3023 Parkerhill Rd.  L5B 4B3, Mississauga",
+                "Latitude": 43.576375,
+                "Longitude": -79.6224125,
+                "@id": "7142a2bf-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6223123,
+                    43.575932
+                ]
+            },
+            "properties": {
+                "Name": "Tatry Non-Profit Housing Corp.",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1994",
+                "OccupancyType": "All",
+                "HalfAddress": "3015 Parkerhill Rd. L5B 4B2",
+                "Phone": "905 276 6073",
+                "Councillor ": "C. Lucas Alves ",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "3015 Parkerhill Rd. L5B 4B2, Mississauga",
+                "Latitude": 43.575932,
+                "Longitude": -79.6223123,
+                "@id": "7142a2c0-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7146393,
+                    43.5509889
+                ]
+            },
+            "properties": {
+                "Name": "Kimbermount Place Inc. / Peel Multicultural",
+                "Ward": 8,
+                "BuildingType": "Apt",
+                "YearBuilt": "1994",
+                "OccupancyType": "Family",
+                "HalfAddress": "4680 Kimbermount Ave. L5M 5W8",
+                "Phone": "905 820 8669",
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "4680 Kimbermount Ave. L5M 5W8, Mississauga",
+                "Latitude": 43.5509889,
+                "Longitude": -79.7146393,
+                "@id": "7142a2c1-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6850102,
+                    43.5400934
+                ]
+            },
+            "properties": {
+                "Name": "Living Waters",
+                "Ward": 8,
+                "BuildingType": "Apt",
+                "YearBuilt": "1984",
+                "OccupancyType": "Senior",
+                "HalfAddress": "2305 South Millway, L5L 3P8",
+                "Phone": "905 820 3888",
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "2305 South Millway, L5L 3P8, Mississauga",
+                "Latitude": 43.5400934,
+                "Longitude": -79.6850102,
+                "@id": "7142a2c2-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7036594,
+                    43.5231941
+                ]
+            },
+            "properties": {
+                "Name": "Pathways - Forest Ridge",
+                "Ward": 8,
+                "BuildingType": "Apt",
+                "YearBuilt": "1991",
+                "OccupancyType": "Family",
+                "HalfAddress": "3420 The Collegeway  L5L 5T2",
+                "Phone": "905 891 0358",
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "3420 The Collegeway  L5L 5T2, Mississauga",
+                "Latitude": 43.5231941,
+                "Longitude": -79.7036594,
+                "@id": "7142a2c3-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7602721,
+                    43.5787137
+                ]
+            },
+            "properties": {
+                "Name": "Edenwood Seniors Village Inc.",
+                "Ward": 9,
+                "BuildingType": "Apt",
+                "YearBuilt": "1991",
+                "OccupancyType": "Senior",
+                "HalfAddress": "3061 Battleford Rd. L5N 6R7",
+                "Phone": "905 527 0221",
+                "Councillor ": "C. Martin Reid ",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "3061 Battleford Rd. L5N 6R7, Mississauga",
+                "Latitude": 43.5787137,
+                "Longitude": -79.7602721,
+                "@id": "7142a2c4-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7475845,
+                    43.5839658
+                ]
+            },
+            "properties": {
+                "Name": "Labourers Local - Montevideo",
+                "Ward": 9,
+                "BuildingType": "T/H",
+                "YearBuilt": "1985",
+                "OccupancyType": "Family",
+                "HalfAddress": "6260 Montevideo Rd. L5N 2N7",
+                "Phone": "416 487 3883",
+                "Councillor ": "C. Martin Reid ",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "6260 Montevideo Rd. L5N 2N7, Mississauga",
+                "Latitude": 43.5839658,
+                "Longitude": -79.7475845,
+                "@id": "7142a2c5-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.705241,
+                    43.5759482
+                ]
+            },
+            "properties": {
+                "Name": "Peel Cheshire Homes Inc. (Ellen House)",
+                "Ward": 11,
+                "BuildingType": "Detached",
+                "YearBuilt": "1976",
+                "OccupancyType": "Family",
+                "HalfAddress": "361 Queen St. S L5M 1M3",
+                "Phone": "905 826 5846",
+                "Councillor ": "C. Brad Butt",
+                "CorporationType": "Non-Profits",
+                "Mun": "Mississauga",
+                "Address": "361 Queen St. S L5M 1M3, Mississauga",
+                "Latitude": 43.5759482,
+                "Longitude": -79.705241,
+                "@id": "7142a2c6-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6041879,
+                    43.6229557
+                ]
+            },
+            "properties": {
+                "Name": "International Ladies Garment Workers Union Housing",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "1994",
+                "OccupancyType": "All",
+                "HalfAddress": "4050 Dixie Rd. L4W 5H4",
+                "Phone": "905 625 7235",
+                "Councillor ": "C. Chris Fonseca ",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "4050 Dixie Rd. L4W 5H4, Mississauga",
+                "Latitude": 43.6229557,
+                "Longitude": -79.6041879,
+                "@id": "7142a2c7-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6438556,
+                    43.6051863
+                ]
+            },
+            "properties": {
+                "Name": "Dan Benedict Co-operative Homes Inc.",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "All",
+                "HalfAddress": "120 Acorn Pl. L4Z 3S7",
+                "Phone": "905 507 8939",
+                "Councillor ": "C. John Kovac",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "120 Acorn Pl. L4Z 3S7, Mississauga",
+                "Latitude": 43.6051863,
+                "Longitude": -79.6438556,
+                "@id": "7142a2c8-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.643879,
+                    43.6045722
+                ]
+            },
+            "properties": {
+                "Name": "Barbertown Co-op",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "All",
+                "HalfAddress": "110 Acorn Place  L4Z 3S7",
+                "Phone": "905 568 9550",
+                "Councillor ": "C. John Kovac",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "110 Acorn Place  L4Z 3S7, Mississauga",
+                "Latitude": 43.6045722,
+                "Longitude": -79.643879,
+                "@id": "7142a2c9-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6807364,
+                    43.5813207
+                ]
+            },
+            "properties": {
+                "Name": "Las Americas Cooperative",
+                "Ward": 6,
+                "BuildingType": "Apt",
+                "YearBuilt": "1993",
+                "OccupancyType": "All",
+                "HalfAddress": "1185 Vanrose St. L5V 1W7",
+                "Phone": "905 567 8445",
+                "Councillor ": "C. Joe Horneck ",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "1185 Vanrose St. L5V 1W7, Mississauga",
+                "Latitude": 43.5813207,
+                "Longitude": -79.6807364,
+                "@id": "7142a2ca-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6475379,
+                    43.5573927
+                ]
+            },
+            "properties": {
+                "Name": "Forestwood Co-operative Homes Inc.",
+                "Ward": 6,
+                "BuildingType": "Apt",
+                "YearBuilt": "1970",
+                "OccupancyType": "All",
+                "HalfAddress": "1180 Forestwood Dr. L5C 1H7",
+                "Phone": "905 897 7966",
+                "Councillor ": "C. Joe Horneck ",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "1180 Forestwood Dr. L5C 1H7, Mississauga",
+                "Latitude": 43.5573927,
+                "Longitude": -79.6475379,
+                "@id": "7142a2cb-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6485805,
+                    43.5571829
+                ]
+            },
+            "properties": {
+                "Name": "Forestwood Co-operative Homes Inc.",
+                "Ward": 6,
+                "BuildingType": "Apt",
+                "YearBuilt": "1970",
+                "OccupancyType": "All",
+                "HalfAddress": "1190 Forestwood Dr. L5C 1H7",
+                "Phone": "905 897 7966",
+                "Councillor ": "C. Joe Horneck ",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "1190 Forestwood Dr. L5C 1H7, Mississauga",
+                "Latitude": 43.5571829,
+                "Longitude": -79.6485805,
+                "@id": "7142a2cc-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6197458,
+                    43.576304
+                ]
+            },
+            "properties": {
+                "Name": "Yarl Co-operative Homes Inc.",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1995",
+                "OccupancyType": "All",
+                "HalfAddress": "2584 Rugby Rd.  L5B 4B4",
+                "Phone": "905 897 5678",
+                "Councillor ": "C. Lucas Alves ",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "2584 Rugby Rd.  L5B 4B4, Mississauga",
+                "Latitude": 43.576304,
+                "Longitude": -79.6197458,
+                "@id": "7142a2cd-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6462331,
+                    43.5277569
+                ]
+            },
+            "properties": {
+                "Name": "Erin Court Co-operative Homes Inc.",
+                "Ward": 8,
+                "BuildingType": "Apt",
+                "YearBuilt": "1990",
+                "OccupancyType": "Family",
+                "HalfAddress": "1900 North Sheridan Way L5K 2R3",
+                "Phone": "905 855 7684",
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "1900 North Sheridan Way L5K 2R3, Mississauga",
+                "Latitude": 43.5277569,
+                "Longitude": -79.6462331,
+                "@id": "7142a2ce-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7353235,
+                    43.5731478
+                ]
+            },
+            "properties": {
+                "Name": "Lom Nava Housing Co-op",
+                "Ward": 9,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "5955 Glen Erin Dr. L5M 5N9",
+                "Phone": "905 821 7622",
+                "Councillor ": "C. Martin Reid ",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "5955 Glen Erin Dr. L5M 5N9, Mississauga",
+                "Latitude": 43.5731478,
+                "Longitude": -79.7353235,
+                "@id": "7142a2cf-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7356767,
+                    43.5745773
+                ]
+            },
+            "properties": {
+                "Name": "Britannia Glen Co-op",
+                "Ward": 9,
+                "BuildingType": "Apt",
+                "YearBuilt": "1993",
+                "OccupancyType": "Family",
+                "HalfAddress": "5975 Glen Erin Dr. L5M5P7",
+                "Phone": "905 567 5525",
+                "Councillor ": "C. Martin Reid ",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "5975 Glen Erin Dr. L5M5P7, Mississauga",
+                "Latitude": 43.5745773,
+                "Longitude": -79.7356767,
+                "@id": "7142a2d0-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7360752,
+                    43.5752762
+                ]
+            },
+            "properties": {
+                "Name": "Britannia Glen Co-op",
+                "Ward": 9,
+                "BuildingType": "Apt",
+                "YearBuilt": "1993",
+                "OccupancyType": "Family",
+                "HalfAddress": "5985 Glen Erin Dr. L5M5P7",
+                "Phone": "905 567 5525",
+                "Councillor ": "C. Martin Reid ",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "5985 Glen Erin Dr. L5M5P7, Mississauga",
+                "Latitude": 43.5752762,
+                "Longitude": -79.7360752,
+                "@id": "7142a2d1-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.736911,
+                    43.574566
+                ]
+            },
+            "properties": {
+                "Name": "Britannia Glen Co-op",
+                "Ward": 9,
+                "BuildingType": "Apt",
+                "YearBuilt": "1993",
+                "OccupancyType": "Family",
+                "HalfAddress": "5995 Glen Erin Dr. L5M5P7",
+                "Phone": "905 567 5525",
+                "Councillor ": "C. Martin Reid ",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "5995 Glen Erin Dr. L5M5P7, Mississauga",
+                "Latitude": 43.574566,
+                "Longitude": -79.736911,
+                "@id": "7142a2d2-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7153858,
+                    43.5815928
+                ]
+            },
+            "properties": {
+                "Name": "Tannery Gates Co-op",
+                "Ward": 11,
+                "BuildingType": "Apt",
+                "YearBuilt": "1996",
+                "OccupancyType": "Family",
+                "HalfAddress": "30 Tannery St. L5M 6B7",
+                "Phone": "905 812 8845",
+                "Councillor ": "C. Brad Butt",
+                "CorporationType": "Co-ops",
+                "Mun": "Mississauga",
+                "Address": "30 Tannery St. L5M 6B7, Mississauga",
+                "Latitude": 43.5815928,
+                "Longitude": -79.7153858,
+                "@id": "7142a2d3-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.5882514,
+                    43.5534554
+                ]
+            },
+            "properties": {
+                "Name": "Stavebank Road",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1970",
+                "OccupancyType": "Senior",
+                "HalfAddress": "35 Stavebank Rd. N  L5G 1L5",
+                "Phone": null,
+                "Councillor ": "C. Stephen Dasko",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "35 Stavebank Rd. N  L5G 1L5, Mississauga",
+                "Latitude": 43.5534554,
+                "Longitude": -79.5882514,
+                "@id": "7142a2d4-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.5681333,
+                    43.5706199
+                ]
+            },
+            "properties": {
+                "Name": "HIAPH House",
+                "Ward": 1,
+                "BuildingType": "Group Home",
+                "YearBuilt": "1992",
+                "OccupancyType": "All",
+                "HalfAddress": "1048 Cawthra Rd.  L5G 4K2",
+                "Phone": null,
+                "Councillor ": "C. Stephen Dasko",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "1048 Cawthra Rd.  L5G 4K2, Mississauga",
+                "Latitude": 43.5706199,
+                "Longitude": -79.5681333,
+                "@id": "7142a2d5-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.5656448,
+                    43.57225649999999
+                ]
+            },
+            "properties": {
+                "Name": "Lakeside Court",
+                "Ward": 1,
+                "BuildingType": "Apt & T/H",
+                "YearBuilt": "1996",
+                "OccupancyType": "All",
+                "HalfAddress": "1022 Greaves Ave. L5E 3J4",
+                "Phone": null,
+                "Councillor ": "C. Stephen Dasko",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "1022 Greaves Ave. L5E 3J4, Mississauga",
+                "Latitude": 43.5722565,
+                "Longitude": -79.5656448,
+                "@id": "7142a2d6-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.56492,
+                    43.57179
+                ]
+            },
+            "properties": {
+                "Name": "Lakeside Court",
+                "Ward": 1,
+                "BuildingType": "Apt & T/H",
+                "YearBuilt": "1996",
+                "OccupancyType": "All",
+                "HalfAddress": "1030 Greaves Ave. L5E 3J4",
+                "Phone": null,
+                "Councillor ": "C. Stephen Dasko",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "1030 Greaves Ave. L5E 3J4, Mississauga",
+                "Latitude": 43.57179,
+                "Longitude": -79.56492,
+                "@id": "7142a2d7-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.5636256,
+                    43.5714303
+                ]
+            },
+            "properties": {
+                "Name": "East Avenue",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1967",
+                "OccupancyType": "Senior",
+                "HalfAddress": "958 East Ave. L5E 1W6",
+                "Phone": null,
+                "Councillor ": "C. Stephen Dasko",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "958 East Ave. L5E 1W6, Mississauga",
+                "Latitude": 43.5714303,
+                "Longitude": -79.5636256,
+                "@id": "7142a2d8-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.55283,
+                    43.58388
+                ]
+            },
+            "properties": {
+                "Name": "Lakeview Promenade",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1991",
+                "OccupancyType": "All",
+                "HalfAddress": "1025 Fergus Ave.  L5E 3G7",
+                "Phone": null,
+                "Councillor ": "C. Stephen Dasko",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "1025 Fergus Ave.  L5E 3G7, Mississauga",
+                "Latitude": 43.58388,
+                "Longitude": -79.55283,
+                "@id": "7142a2d9-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.5534437,
+                    43.5840016
+                ]
+            },
+            "properties": {
+                "Name": "Lakeview Promenade",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1991",
+                "OccupancyType": "All",
+                "HalfAddress": "1035 Fergus Ave.  L5E 3G7",
+                "Phone": null,
+                "Councillor ": "C. Stephen Dasko",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "1035 Fergus Ave.  L5E 3G7, Mississauga",
+                "Latitude": 43.5840016,
+                "Longitude": -79.5534437,
+                "@id": "7142a2da-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6475336,
+                    43.5113762
+                ]
+            },
+            "properties": {
+                "Name": "Hillside Place",
+                "Ward": 2,
+                "BuildingType": "Apt",
+                "YearBuilt": "1984",
+                "OccupancyType": "Senior",
+                "HalfAddress": "2440 Truscott Dr.  L5J 4N5",
+                "Phone": null,
+                "Councillor ": "C. Tom Ellard",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "2440 Truscott Dr.  L5J 4N5, Mississauga",
+                "Latitude": 43.5113762,
+                "Longitude": -79.6475336,
+                "@id": "7142a2db-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6175642,
+                    43.6142164
+                ]
+            },
+            "properties": {
+                "Name": "Sydenham Place",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "1984",
+                "OccupancyType": "All",
+                "HalfAddress": "4100 Westminster Pl.  L4W 4E8",
+                "Phone": null,
+                "Councillor ": "C. Chris Fonseca ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "4100 Westminster Pl.  L4W 4E8, Mississauga",
+                "Latitude": 43.6142164,
+                "Longitude": -79.6175642,
+                "@id": "7142a2dc-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6183328,
+                    43.6138201
+                ]
+            },
+            "properties": {
+                "Name": "Sydenham Place",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "1984",
+                "OccupancyType": "All",
+                "HalfAddress": "4110 Westminster Pl.  L4W 4E8",
+                "Phone": null,
+                "Councillor ": "C. Chris Fonseca ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "4110 Westminster Pl.  L4W 4E8, Mississauga",
+                "Latitude": 43.6138201,
+                "Longitude": -79.6183328,
+                "@id": "7142a2dd-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.57817260000002,
+                    43.6202583
+                ]
+            },
+            "properties": {
+                "Name": "Twin Pines",
+                "Ward": 3,
+                "BuildingType": "Mobile Homes",
+                "YearBuilt": null,
+                "OccupancyType": null,
+                "HalfAddress": "1749 Dundas St. E.  L4X 2R6",
+                "Phone": null,
+                "Councillor ": "C. Chris Fonseca ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "1749 Dundas St. E.  L4X 2R6, Mississauga",
+                "Latitude": 43.6202583,
+                "Longitude": -79.5781726,
+                "@id": "7142a2de-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.5763494,
+                    43.6181887
+                ]
+            },
+            "properties": {
+                "Name": "Summerville Pines",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "2005",
+                "OccupancyType": "Senior",
+                "HalfAddress": "1745 Dundas St. E.  L4X 3A4",
+                "Phone": null,
+                "Councillor ": "C. Chris Fonseca ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "1745 Dundas St. E.  L4X 3A4, Mississauga",
+                "Latitude": 43.6181887,
+                "Longitude": -79.5763494,
+                "@id": "7142a2df-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.5902395,
+                    43.6090666
+                ]
+            },
+            "properties": {
+                "Name": "Queen Frederica",
+                "Ward": 3,
+                "BuildingType": "Bungalow, T/H, Apt",
+                "YearBuilt": "1967 & 1972",
+                "OccupancyType": "All",
+                "HalfAddress": "3130 Queen Frederica Dr.  L4Y 3A8",
+                "Phone": null,
+                "Councillor ": "C. Chris Fonseca ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3130 Queen Frederica Dr.  L4Y 3A8, Mississauga",
+                "Latitude": 43.6090666,
+                "Longitude": -79.5902395,
+                "@id": "7142a2e0-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.5894337,
+                    43.6086967
+                ]
+            },
+            "properties": {
+                "Name": "Queen Frederica",
+                "Ward": 3,
+                "BuildingType": "Bungalow, T/H, Apt",
+                "YearBuilt": "1967 & 1972",
+                "OccupancyType": "All",
+                "HalfAddress": "3070 Queen Frederica Dr.  L4Y 3A8",
+                "Phone": null,
+                "Councillor ": "C. Chris Fonseca ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3070 Queen Frederica Dr.  L4Y 3A8, Mississauga",
+                "Latitude": 43.6086967,
+                "Longitude": -79.5894337,
+                "@id": "7142a2e1-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.5961973,
+                    43.5989014
+                ]
+            },
+            "properties": {
+                "Name": "Riley Court",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "1983",
+                "OccupancyType": "All",
+                "HalfAddress": "880 Riley Crt.  L4Y 4E2",
+                "Phone": null,
+                "Councillor ": "C. Chris Fonseca ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "880 Riley Crt.  L4Y 4E2, Mississauga",
+                "Latitude": 43.5989014,
+                "Longitude": -79.5961973,
+                "@id": "7142a2e2-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6457377,
+                    43.6052766
+                ]
+            },
+            "properties": {
+                "Name": "Weaver's Hill",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "All",
+                "HalfAddress": "85 Acorn Pl. L4Z 3N2",
+                "Phone": null,
+                "Councillor ": "C. John Kovac",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "85 Acorn Pl. L4Z 3N2, Mississauga",
+                "Latitude": 43.6052766,
+                "Longitude": -79.6457377,
+                "@id": "7142a2e3-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6451749,
+                    43.605802
+                ]
+            },
+            "properties": {
+                "Name": "Weaver's Hill",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "All",
+                "HalfAddress": "121 Acorn Pl. L4Z 3N2",
+                "Phone": null,
+                "Councillor ": "C. John Kovac",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "121 Acorn Pl. L4Z 3N2, Mississauga",
+                "Latitude": 43.605802,
+                "Longitude": -79.6451749,
+                "@id": "7142a2e4-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.632944,
+                    43.6077207
+                ]
+            },
+            "properties": {
+                "Name": "The Meadows",
+                "Ward": 4,
+                "BuildingType": "Walkups",
+                "YearBuilt": "1983",
+                "OccupancyType": "All",
+                "HalfAddress": "385 Rathburn Rd. E. L4Z 1V6",
+                "Phone": null,
+                "Councillor ": "C. John Kovac",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "385 Rathburn Rd. E. L4Z 1V6, Mississauga",
+                "Latitude": 43.6077207,
+                "Longitude": -79.632944,
+                "@id": "7142a2e5-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6336156,
+                    43.6076427
+                ]
+            },
+            "properties": {
+                "Name": "The Meadows",
+                "Ward": 4,
+                "BuildingType": "Walkups",
+                "YearBuilt": "1983",
+                "OccupancyType": "All",
+                "HalfAddress": "395 Rathburn Rd. E. L4Z 1V6",
+                "Phone": null,
+                "Councillor ": "C. John Kovac",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "395 Rathburn Rd. E. L4Z 1V6, Mississauga",
+                "Latitude": 43.6076427,
+                "Longitude": -79.6336156,
+                "@id": "7142a2e6-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6337293,
+                    43.6083661
+                ]
+            },
+            "properties": {
+                "Name": "The Meadows",
+                "Ward": 4,
+                "BuildingType": "Walkups",
+                "YearBuilt": "1983",
+                "OccupancyType": "All",
+                "HalfAddress": "405 Rathburn Rd. E. L4Z 1V6",
+                "Phone": null,
+                "Councillor ": "C. John Kovac",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "405 Rathburn Rd. E. L4Z 1V6, Mississauga",
+                "Latitude": 43.6083661,
+                "Longitude": -79.6337293,
+                "@id": "7142a2e7-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.613648,
+                    43.5920338
+                ]
+            },
+            "properties": {
+                "Name": "Cliff Road",
+                "Ward": 4,
+                "BuildingType": "T/H",
+                "YearBuilt": "1973",
+                "OccupancyType": "All",
+                "HalfAddress": "3225 Cliff Rd.  L5A 3C6",
+                "Phone": null,
+                "Councillor ": "C. John Kovac",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3225 Cliff Rd.  L5A 3C6, Mississauga",
+                "Latitude": 43.5920338,
+                "Longitude": -79.613648,
+                "@id": "7142a2e8-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.627174,
+                    43.5884723
+                ]
+            },
+            "properties": {
+                "Name": "Fairview Place",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1984",
+                "OccupancyType": "All",
+                "HalfAddress": "15 Fairview Rd.  L5A 4C6",
+                "Phone": null,
+                "Councillor ": "C. John Kovac",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "15 Fairview Rd.  L5A 4C6, Mississauga",
+                "Latitude": 43.5884723,
+                "Longitude": -79.627174,
+                "@id": "7142a2e9-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6431325,
+                    43.72269379999999
+                ]
+            },
+            "properties": {
+                "Name": "Westwood Place",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1987",
+                "OccupancyType": "All",
+                "HalfAddress": "7435 Goreway Dr. L4T 4G5",
+                "Phone": null,
+                "Councillor ": "C. Natalie Hart",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "7435 Goreway Dr. L4T 4G5, Mississauga",
+                "Latitude": 43.7226938,
+                "Longitude": -79.6431325,
+                "@id": "7142a2ea-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6410656,
+                    43.7199228
+                ]
+            },
+            "properties": {
+                "Name": "Ridgewood Court",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1986",
+                "OccupancyType": "Sen. All",
+                "HalfAddress": "7340 Goreway Dr.  L4T 4H2",
+                "Phone": null,
+                "Councillor ": "C. Natalie Hart",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "7340 Goreway Dr.  L4T 4H2, Mississauga",
+                "Latitude": 43.7199228,
+                "Longitude": -79.6410656,
+                "@id": "7142a2eb-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6333218,
+                    43.718028
+                ]
+            },
+            "properties": {
+                "Name": "Etude Drive",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1974",
+                "OccupancyType": "Senior",
+                "HalfAddress": "3580 Etude Dr.  L4T 3T8",
+                "Phone": null,
+                "Councillor ": "C. Natalie Hart",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3580 Etude Dr.  L4T 3T8, Mississauga",
+                "Latitude": 43.718028,
+                "Longitude": -79.6333218,
+                "@id": "7142a2ec-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6251082,
+                    43.7189302
+                ]
+            },
+            "properties": {
+                "Name": "Derrybrae Place",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1993",
+                "OccupancyType": "All",
+                "HalfAddress": "7095 Rexwood Rd.  L4T 4J6 ",
+                "Phone": null,
+                "Councillor ": "C. Natalie Hart",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "7095 Rexwood Rd.  L4T 4J6 , Mississauga",
+                "Latitude": 43.7189302,
+                "Longitude": -79.6251082,
+                "@id": "7142a2ed-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6622934,
+                    43.6125966
+                ]
+            },
+            "properties": {
+                "Name": "Britannia Place",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1988",
+                "OccupancyType": "All",
+                "HalfAddress": "25 Glenn Hawthorne Blvd. L5R 3E6",
+                "Phone": null,
+                "Councillor ": "C. Natalie Hart",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "25 Glenn Hawthorne Blvd. L5R 3E6, Mississauga",
+                "Latitude": 43.6125966,
+                "Longitude": -79.6622934,
+                "@id": "7142a2ee-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6624023,
+                    43.6120483
+                ]
+            },
+            "properties": {
+                "Name": "Angela's Place",
+                "Ward": 5,
+                "BuildingType": "Transitional Housing ",
+                "YearBuilt": "2005",
+                "OccupancyType": "Family",
+                "HalfAddress": "45 Glenn Hawthorne Blvd.  L5R 4J9",
+                "Phone": null,
+                "Councillor ": "C. Natalie Hart",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "45 Glenn Hawthorne Blvd.  L5R 4J9, Mississauga",
+                "Latitude": 43.6120483,
+                "Longitude": -79.6624023,
+                "@id": "7142a2ef-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6565589,
+                    43.6084202
+                ]
+            },
+            "properties": {
+                "Name": "Gardenview Court",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1989",
+                "OccupancyType": "All",
+                "HalfAddress": "20 Ceremonial Dr.  L5R 3E5",
+                "Phone": null,
+                "Councillor ": "C. Natalie Hart",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "20 Ceremonial Dr.  L5R 3E5, Mississauga",
+                "Latitude": 43.6084202,
+                "Longitude": -79.6565589,
+                "@id": "7142a2f0-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7094874,
+                    43.5970935
+                ]
+            },
+            "properties": {
+                "Name": "Creditbend Terrace",
+                "Ward": 6,
+                "BuildingType": "T/H",
+                "YearBuilt": "1991",
+                "OccupancyType": "All",
+                "HalfAddress": "5955 Creditview Rd. L5V 1N4",
+                "Phone": null,
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "5955 Creditview Rd. L5V 1N4, Mississauga",
+                "Latitude": 43.5970935,
+                "Longitude": -79.7094874,
+                "@id": "7142a2f1-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6682903,
+                    43.5689774
+                ]
+            },
+            "properties": {
+                "Name": "Erindale Terrace",
+                "Ward": 6,
+                "BuildingType": "Apt",
+                "YearBuilt": "1984",
+                "OccupancyType": "All",
+                "HalfAddress": "1290 Rathburn Rd.  L5C 4E4",
+                "Phone": null,
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "1290 Rathburn Rd.  L5C 4E4, Mississauga",
+                "Latitude": 43.5689774,
+                "Longitude": -79.6682903,
+                "@id": "7142a2f2-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6449129,
+                    43.5818152
+                ]
+            },
+            "properties": {
+                "Name": "The Redmond",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "All",
+                "HalfAddress": "3655 Redmond Rd.  L5B 4A4",
+                "Phone": null,
+                "Councillor ": "C. Dipika Damerla",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3655 Redmond Rd.  L5B 4A4, Mississauga",
+                "Latitude": 43.5818152,
+                "Longitude": -79.6449129,
+                "@id": "7142a2f3-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6258741,
+                    43.5862097
+                ]
+            },
+            "properties": {
+                "Name": "Bella Vista Place",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1984",
+                "OccupancyType": "All",
+                "HalfAddress": "30 Hanson Rd. L5B 3A7",
+                "Phone": null,
+                "Councillor ": "C. Dipika Damerla",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "30 Hanson Rd. L5B 3A7, Mississauga",
+                "Latitude": 43.5862097,
+                "Longitude": -79.6258741,
+                "@id": "7142a2f4-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6207743,
+                    43.5790392
+                ]
+            },
+            "properties": {
+                "Name": "Surveyor's Point",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "Senior",
+                "HalfAddress": "111 Agnes St.  L5B 4A8",
+                "Phone": null,
+                "Councillor ": "C. Dipika Damerla",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "111 Agnes St.  L5B 4A8, Mississauga",
+                "Latitude": 43.5790392,
+                "Longitude": -79.6207743,
+                "@id": "7142a2f5-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6153458,
+                    43.5770498
+                ]
+            },
+            "properties": {
+                "Name": "King Street",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1974",
+                "OccupancyType": "Senior",
+                "HalfAddress": "66 King St.  L5B 2H7",
+                "Phone": null,
+                "Councillor ": "C. Dipika Damerla",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "66 King St.  L5B 2H7, Mississauga",
+                "Latitude": 43.5770498,
+                "Longitude": -79.6153458,
+                "@id": "7142a2f6-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6127039,
+                    43.5845991
+                ]
+            },
+            "properties": {
+                "Name": "Confederation Place",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1995",
+                "OccupancyType": "All",
+                "HalfAddress": "169 Dundas St.  L5A 1W4",
+                "Phone": null,
+                "Councillor ": "C. Dipika Damerla",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "169 Dundas St.  L5A 1W4, Mississauga",
+                "Latitude": 43.5845991,
+                "Longitude": -79.6127039,
+                "@id": "7142a2f7-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6202763,
+                    43.5763888
+                ]
+            },
+            "properties": {
+                "Name": "The Castlebrook",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1995",
+                "OccupancyType": "All",
+                "HalfAddress": "2590 Rugby Rd.  L5B 4B5",
+                "Phone": null,
+                "Councillor ": "C. Dipika Damerla",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "2590 Rugby Rd.  L5B 4B5, Mississauga",
+                "Latitude": 43.5763888,
+                "Longitude": -79.6202763,
+                "@id": "7142a2f8-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6558246,
+                    43.5319542
+                ]
+            },
+            "properties": {
+                "Name": "Hammond Road",
+                "Ward": 8,
+                "BuildingType": "Group Home",
+                "YearBuilt": "1988",
+                "OccupancyType": "Family",
+                "HalfAddress": "2330 Hammond Rd.  L5K 1T2",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "2330 Hammond Rd.  L5K 1T2, Mississauga",
+                "Latitude": 43.5319542,
+                "Longitude": -79.6558246,
+                "@id": "7142a2f9-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.669845,
+                    43.5361284
+                ]
+            },
+            "properties": {
+                "Name": "Gran Columbia",
+                "Ward": 8,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "3058 Fifth Line  L5K 2E2",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3058 Fifth Line  L5K 2E2, Mississauga",
+                "Latitude": 43.5361284,
+                "Longitude": -79.669845,
+                "@id": "7142a2fa-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6744232,
+                    43.5417539
+                ]
+            },
+            "properties": {
+                "Name": "Springmill Terrace",
+                "Ward": 8,
+                "BuildingType": "T/H",
+                "YearBuilt": "1981",
+                "OccupancyType": "Family",
+                "HalfAddress": "3280 South Millway  L5L 3H3",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3280 South Millway  L5L 3H3, Mississauga",
+                "Latitude": 43.5417539,
+                "Longitude": -79.6744232,
+                "@id": "7142a2fb-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.67503090000001,
+                    43.5421655
+                ]
+            },
+            "properties": {
+                "Name": "Springmill Terrace",
+                "Ward": 8,
+                "BuildingType": "T/H",
+                "YearBuilt": "1981",
+                "OccupancyType": "Family",
+                "HalfAddress": "3330 South Millway  L5L 3H3",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3330 South Millway  L5L 3H3, Mississauga",
+                "Latitude": 43.5421655,
+                "Longitude": -79.6750309,
+                "@id": "7142a2fc-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6873509,
+                    43.5453303
+                ]
+            },
+            "properties": {
+                "Name": "Forster Terrace",
+                "Ward": 8,
+                "BuildingType": "T/H",
+                "YearBuilt": "1989",
+                "OccupancyType": "Family",
+                "HalfAddress": "2251 Burnhamthorpe Rd. W.  L5L 3M4",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "2251 Burnhamthorpe Rd. W.  L5L 3M4, Mississauga",
+                "Latitude": 43.5453303,
+                "Longitude": -79.6873509,
+                "@id": "7142a2fd-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6887558,
+                    43.5444067
+                ]
+            },
+            "properties": {
+                "Name": "Forster Terrace",
+                "Ward": 8,
+                "BuildingType": "T/H",
+                "YearBuilt": "1989",
+                "OccupancyType": "Family",
+                "HalfAddress": "2301 Burnhamthorpe Rd. W.  L5L 3M4",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "2301 Burnhamthorpe Rd. W.  L5L 3M4, Mississauga",
+                "Latitude": 43.5444067,
+                "Longitude": -79.6887558,
+                "@id": "7142a2fe-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6830349,
+                    43.5411609
+                ]
+            },
+            "properties": {
+                "Name": "South Common Court",
+                "Ward": 8,
+                "BuildingType": "Apt",
+                "YearBuilt": "1981",
+                "OccupancyType": "Seniors",
+                "HalfAddress": "2250 South Millway  L5L 3J6",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "2250 South Millway  L5L 3J6, Mississauga",
+                "Latitude": 43.5411609,
+                "Longitude": -79.6830349,
+                "@id": "7142a2ff-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.686241,
+                    43.5381779
+                ]
+            },
+            "properties": {
+                "Name": "Glenway Court",
+                "Ward": 8,
+                "BuildingType": "T/H",
+                "YearBuilt": "1989",
+                "OccupancyType": "Family",
+                "HalfAddress": "3477 Glen Erin Dr. L5L 2G1",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3477 Glen Erin Dr. L5L 2G1, Mississauga",
+                "Latitude": 43.5381779,
+                "Longitude": -79.686241,
+                "@id": "7142a300-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6844357,
+                    43.5380721
+                ]
+            },
+            "properties": {
+                "Name": "Glenway Court",
+                "Ward": 8,
+                "BuildingType": "T/H",
+                "YearBuilt": "1989",
+                "OccupancyType": "Family",
+                "HalfAddress": "2401 The Collegeway L5L 2G1",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "2401 The Collegeway L5L 2G1, Mississauga",
+                "Latitude": 43.5380721,
+                "Longitude": -79.6844357,
+                "@id": "7142a301-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6845647,
+                    43.5373937
+                ]
+            },
+            "properties": {
+                "Name": "Glenway Court",
+                "Ward": 8,
+                "BuildingType": "T/H",
+                "YearBuilt": "1989",
+                "OccupancyType": "Family",
+                "HalfAddress": "2433 The Collegeway L5L 2G1",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "2433 The Collegeway L5L 2G1, Mississauga",
+                "Latitude": 43.5373937,
+                "Longitude": -79.6845647,
+                "@id": "7142a302-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7049058,
+                    43.5250805
+                ]
+            },
+            "properties": {
+                "Name": "Springfield Gardens",
+                "Ward": 8,
+                "BuildingType": "Apt",
+                "YearBuilt": "1990",
+                "OccupancyType": "Family",
+                "HalfAddress": "3570 Colonial Dr. L5L 5R9",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3570 Colonial Dr. L5L 5R9, Mississauga",
+                "Latitude": 43.5250805,
+                "Longitude": -79.7049058,
+                "@id": "7142a303-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7056013,
+                    43.5249932
+                ]
+            },
+            "properties": {
+                "Name": "Springfield Gardens",
+                "Ward": 8,
+                "BuildingType": "Apt",
+                "YearBuilt": "1990",
+                "OccupancyType": "Family",
+                "HalfAddress": "3590 Colonial Dr. L5L 5R9",
+                "Phone": null,
+                "Councillor ": "C. Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3590 Colonial Dr. L5L 5R9, Mississauga",
+                "Latitude": 43.5249932,
+                "Longitude": -79.7056013,
+                "@id": "7142a304-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7023348,
+                    43.5246241
+                ]
+            },
+            "properties": {
+                "Name": "Colonial Terrace",
+                "Ward": 8,
+                "BuildingType": "T/H, W/U",
+                "YearBuilt": "1991",
+                "OccupancyType": "Family",
+                "HalfAddress": "3480 Colonial Dr. L5L 5T5",
+                "Phone": null,
+                "Councillor ": "C.Matt Mahoney",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "3480 Colonial Dr. L5L 5T5, Mississauga",
+                "Latitude": 43.5246241,
+                "Longitude": -79.7023348,
+                "@id": "7142a305-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.738091,
+                    43.57523550000001
+                ]
+            },
+            "properties": {
+                "Name": "Arcadia Glen",
+                "Ward": 9,
+                "BuildingType": "Apt",
+                "YearBuilt": "1981",
+                "OccupancyType": "Family",
+                "HalfAddress": "6025 Glen Erin Dr.  L5N 2X1",
+                "Phone": null,
+                "Councillor ": "C. Martin Reid ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "6025 Glen Erin Dr.  L5N 2X1, Mississauga",
+                "Latitude": 43.5752355,
+                "Longitude": -79.738091,
+                "@id": "7142a306-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7388199,
+                    43.5757599
+                ]
+            },
+            "properties": {
+                "Name": "Arcadia Glen",
+                "Ward": 9,
+                "BuildingType": "Apt",
+                "YearBuilt": "1981",
+                "OccupancyType": "Family",
+                "HalfAddress": "6045 Glen Erin Dr.  L5N 2X1",
+                "Phone": null,
+                "Councillor ": "C. Martin Reid ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "6045 Glen Erin Dr.  L5N 2X1, Mississauga",
+                "Latitude": 43.5757599,
+                "Longitude": -79.7388199,
+                "@id": "7142a307-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7550584,
+                    43.5893302
+                ]
+            },
+            "properties": {
+                "Name": "Mason's Landing",
+                "Ward": 9,
+                "BuildingType": "T/H, W/U",
+                "YearBuilt": "1982",
+                "OccupancyType": "Family",
+                "HalfAddress": "2660 Aquitaine Ave. L5N 3K4",
+                "Phone": null,
+                "Councillor ": "C. Martin Reid ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Mississauga",
+                "Address": "2660 Aquitaine Ave. L5N 3K4, Mississauga",
+                "Latitude": 43.5893302,
+                "Longitude": -79.7550584,
+                "@id": "7142a308-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6848082,
+                    43.5771558
+                ]
+            },
+            "properties": {
+                "Name": "Creditvale Mills",
+                "Ward": 6,
+                "BuildingType": "Apt",
+                "YearBuilt": "2013",
+                "OccupancyType": "Sen.All",
+                "HalfAddress": "1535 South Parade Court  L5M 0T8",
+                "Phone": null,
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "Regional Builds",
+                "Mun": "Mississauga",
+                "Address": "1535 South Parade Court  L5M 0T8, Mississauga",
+                "Latitude": 43.5771558,
+                "Longitude": -79.6848082,
+                "@id": "7142a309-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6854111,
+                    43.5770506
+                ]
+            },
+            "properties": {
+                "Name": "Creditvale Mills",
+                "Ward": 6,
+                "BuildingType": "Apt",
+                "YearBuilt": "2013",
+                "OccupancyType": "Sen.All",
+                "HalfAddress": "1555 South Parade Court  L5M 0T8",
+                "Phone": null,
+                "Councillor ": "C. Joe Horneck",
+                "CorporationType": "Regional Builds",
+                "Mun": "Mississauga",
+                "Address": "1555 South Parade Court  L5M 0T8, Mississauga",
+                "Latitude": 43.5770506,
+                "Longitude": -79.6854111,
+                "@id": "7142a30a-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.621897,
+                    43.57754389999999
+                ]
+            },
+            "properties": {
+                "Name": "Millbrook Place",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "2004",
+                "OccupancyType": "Sen.All",
+                "HalfAddress": "177 Dundas St. W.  L5B 4M5",
+                "Phone": null,
+                "Councillor ": "C. Lucas Alves ",
+                "CorporationType": "Regional Builds",
+                "Mun": "Mississauga",
+                "Address": "177 Dundas St. W.  L5B 4M5, Mississauga",
+                "Latitude": 43.5775439,
+                "Longitude": -79.621897,
+                "@id": "7142a30b-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7601292,
+                    43.70218879999999
+                ]
+            },
+            "properties": {
+                "Name": "Kennedy Road Tabernacle (The Heritage)",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1974",
+                "OccupancyType": "Senior",
+                "HalfAddress": "170 Vodden St. E. L6V 1X9",
+                "Phone": "905 459 4128",
+                "Councillor ": "C.Paul Vicente/Rowena Santos ",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "170 Vodden St. E. L6V 1X9, Brampton",
+                "Latitude": 43.7021888,
+                "Longitude": -79.7601292,
+                "@id": "7142a30c-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7577637,
+                    43.68970059999999
+                ]
+            },
+            "properties": {
+                "Name": "Grace Retirement and Community Enterprises Inc. ",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1983",
+                "OccupancyType": "Senior",
+                "HalfAddress": "17 Scott St. L6V 3Y6",
+                "Phone": "905 457 7777",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "17 Scott St. L6V 3Y6, Brampton",
+                "Latitude": 43.6897006,
+                "Longitude": -79.7577637,
+                "@id": "7142a30d-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7718495,
+                    43.68433539999999
+                ]
+            },
+            "properties": {
+                "Name": "Union Housing Opportunities Peel Halton Inc. ",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "116 Railroad St. L6X 4J3",
+                "Phone": "905 979 2965",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "116 Railroad St. L6X 4J3, Brampton",
+                "Latitude": 43.6843354,
+                "Longitude": -79.7718495,
+                "@id": "7142a30e-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7525225,
+                    43.6849411
+                ]
+            },
+            "properties": {
+                "Name": "St. Mary's Senior Citizen's Residence",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "1991",
+                "OccupancyType": "Senior",
+                "HalfAddress": "71 Mary St.  L6W 4P8",
+                "Phone": "905 451 1767",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "71 Mary St.  L6W 4P8, Brampton",
+                "Latitude": 43.6849411,
+                "Longitude": -79.7525225,
+                "@id": "7142a30f-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7630998,
+                    43.64275079999999
+                ]
+            },
+            "properties": {
+                "Name": "Villa Polonia",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "2013",
+                "OccupancyType": "Sen.Fam.",
+                "HalfAddress": "30 Polonia Ave.",
+                "Phone": "905 451 8195",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "30 Polonia Ave., Brampton",
+                "Latitude": 43.6427508,
+                "Longitude": -79.7630998,
+                "@id": "7142a310-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7632128,
+                    43.6430539
+                ]
+            },
+            "properties": {
+                "Name": "Villa Polonia",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "2013",
+                "OccupancyType": "Sen.Fam.",
+                "HalfAddress": "40 Polonia Ave.",
+                "Phone": "905 451 8195",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "40 Polonia Ave., Brampton",
+                "Latitude": 43.6430539,
+                "Longitude": -79.7632128,
+                "@id": "7142a311-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7633805,
+                    43.6611053
+                ]
+            },
+            "properties": {
+                "Name": "Indo-Canadian Non-Profit Housing Corporation",
+                "Ward": 4,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "2-71 Stokes Rd. L6Y 4V3",
+                "Phone": "905 459 5700",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "2-71 Stokes Rd. L6Y 4V3, Brampton",
+                "Latitude": 43.6611053,
+                "Longitude": -79.7633805,
+                "@id": "7142a312-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.742197,
+                    43.6542147
+                ]
+            },
+            "properties": {
+                "Name": "Holland Christian - Covenant",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1979",
+                "OccupancyType": "Senior",
+                "HalfAddress": "7900 McLaughlin Rd. S. L6V 3N2",
+                "Phone": "905 463 7002",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "7900 McLaughlin Rd. S. L6V 3N2, Brampton",
+                "Latitude": 43.6542147,
+                "Longitude": -79.742197,
+                "@id": "7142a313-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.742197,
+                    43.6542147
+                ]
+            },
+            "properties": {
+                "Name": "Holland Christian Homes - Trinity Tower",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1979",
+                "OccupancyType": "Senior",
+                "HalfAddress": "7900 McLaughlin Rd. S. L6V 3N2",
+                "Phone": "905 463 7002",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "7900 McLaughlin Rd. S. L6V 3N2, Brampton",
+                "Latitude": 43.6542147,
+                "Longitude": -79.742197,
+                "@id": "7142a314-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.742197,
+                    43.6542147
+                ]
+            },
+            "properties": {
+                "Name": "Holland Christian Homes - Hope Tower",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1979",
+                "OccupancyType": "Senior",
+                "HalfAddress": "7900 McLaughlin Rd. S. L6V 3N2",
+                "Phone": "905 463 7002",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "7900 McLaughlin Rd. S. L6V 3N2, Brampton",
+                "Latitude": 43.6542147,
+                "Longitude": -79.742197,
+                "@id": "7142a315-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7395487,
+                    43.6523806
+                ]
+            },
+            "properties": {
+                "Name": "United Achievers Non Profit Housing - Mahogany Place",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1993",
+                "OccupancyType": "Family",
+                "HalfAddress": "7820 McLaughlin Rd. S.  L6V 4W3",
+                "Phone": "905 979 2965",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "7820 McLaughlin Rd. S.  L6V 4W3, Brampton",
+                "Latitude": 43.6523806,
+                "Longitude": -79.7395487,
+                "@id": "7142a316-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.72944090000001,
+                    43.6574753
+                ]
+            },
+            "properties": {
+                "Name": "Kancro Non Profit Homes Corp.- Neelands Place",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "66 Malta Ave.  L6V 4V9",
+                "Phone": "905 451 7276",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan",
+                "CorporationType": "Non-Profits",
+                "Mun": "Brampton",
+                "Address": "66 Malta Ave.  L6V 4V9, Brampton",
+                "Latitude": 43.6574753,
+                "Longitude": -79.7294409,
+                "@id": "7142a317-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7638714,
+                    43.6875267
+                ]
+            },
+            "properties": {
+                "Name": "Chegoggin Co-operative Homes Inc. ",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "11 Church St. W L6X 4J7",
+                "Phone": "905 796 8007",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "Co-ops",
+                "Mun": "Brampton",
+                "Address": "11 Church St. W L6X 4J7, Brampton",
+                "Latitude": 43.6875267,
+                "Longitude": -79.7638714,
+                "@id": "7142a318-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7285677,
+                    43.6576181
+                ]
+            },
+            "properties": {
+                "Name": "Bayanihan non profit co-operative homes inc. ",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1993",
+                "OccupancyType": "Family",
+                "HalfAddress": "54 Malta Ave. L6Y 4W6",
+                "Phone": "905 451 0784",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan",
+                "CorporationType": "Co-ops",
+                "Mun": "Brampton",
+                "Address": "54 Malta Ave. L6Y 4W6, Brampton",
+                "Latitude": 43.6576181,
+                "Longitude": -79.7285677,
+                "@id": "7142a319-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.777364,
+                    43.7143919
+                ]
+            },
+            "properties": {
+                "Name": "Parkholme Place",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1986",
+                "OccupancyType": "Family",
+                "HalfAddress": "1-31 Parkholme Place  L6V 4G3",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "1-31 Parkholme Place  L6V 4G3, Brampton",
+                "Latitude": 43.7143919,
+                "Longitude": -79.777364,
+                "@id": "7142a31a-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7530312,
+                    43.6950233
+                ]
+            },
+            "properties": {
+                "Name": "Whillans Gate",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1991",
+                "OccupancyType": "Family",
+                "HalfAddress": "22 Beech St.  L6V 1V1",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "22 Beech St.  L6V 1V1, Brampton",
+                "Latitude": 43.6950233,
+                "Longitude": -79.7530312,
+                "@id": "7142a31b-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7568508,
+                    43.6894348
+                ]
+            },
+            "properties": {
+                "Name": "Maple Avenue",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1977",
+                "OccupancyType": "Seniors",
+                "HalfAddress": "1 Maple Ave. L6V 3E1",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "1 Maple Ave. L6V 3E1, Brampton",
+                "Latitude": 43.6894348,
+                "Longitude": -79.7568508,
+                "@id": "7142a31c-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7782552,
+                    43.6955473
+                ]
+            },
+            "properties": {
+                "Name": "Clipstone Court",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "27 Clipstone Crt. L6X 4J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "27 Clipstone Crt. L6X 4J5, Brampton",
+                "Latitude": 43.6955473,
+                "Longitude": -79.7782552,
+                "@id": "7142a31d-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.777697,
+                    43.6955692
+                ]
+            },
+            "properties": {
+                "Name": "Clipstone Court",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "28 Clipstone Crt. L6X 4J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "28 Clipstone Crt. L6X 4J5, Brampton",
+                "Latitude": 43.6955692,
+                "Longitude": -79.777697,
+                "@id": "7142a31e-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7783227,
+                    43.6955479
+                ]
+            },
+            "properties": {
+                "Name": "Clipstone Court",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "29 Clipstone Crt. L6X 4J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "29 Clipstone Crt. L6X 4J5, Brampton",
+                "Latitude": 43.6955479,
+                "Longitude": -79.7783227,
+                "@id": "7142a31f-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.777697,
+                    43.6955692
+                ]
+            },
+            "properties": {
+                "Name": "Clipstone Court",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "30 Clipstone Crt. L6X 4J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "30 Clipstone Crt. L6X 4J5, Brampton",
+                "Latitude": 43.6955692,
+                "Longitude": -79.777697,
+                "@id": "7142a320-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7783468,
+                    43.695458
+                ]
+            },
+            "properties": {
+                "Name": "Clipstone Court",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "31 Clipstone Crt. L6X 4J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "31 Clipstone Crt. L6X 4J5, Brampton",
+                "Latitude": 43.695458,
+                "Longitude": -79.7783468,
+                "@id": "7142a321-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.777697,
+                    43.6955692
+                ]
+            },
+            "properties": {
+                "Name": "Clipstone Court",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "32 Clipstone Crt. L6X 4J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "32 Clipstone Crt. L6X 4J5, Brampton",
+                "Latitude": 43.6955692,
+                "Longitude": -79.777697,
+                "@id": "7142a322-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.778369,
+                    43.695386
+                ]
+            },
+            "properties": {
+                "Name": "Clipstone Court",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "33 Clipstone Crt. L6X 4J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "33 Clipstone Crt. L6X 4J5, Brampton",
+                "Latitude": 43.695386,
+                "Longitude": -79.778369,
+                "@id": "7142a323-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.777697,
+                    43.6955692
+                ]
+            },
+            "properties": {
+                "Name": "Clipstone Court",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "34 Clipstone Crt. L6X 4J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "34 Clipstone Crt. L6X 4J5, Brampton",
+                "Latitude": 43.6955692,
+                "Longitude": -79.777697,
+                "@id": "7142a324-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7783074,
+                    43.69533149999999
+                ]
+            },
+            "properties": {
+                "Name": "Clipstone Court",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "35 Clipstone Crt. L6X 4J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "35 Clipstone Crt. L6X 4J5, Brampton",
+                "Latitude": 43.6953315,
+                "Longitude": -79.7783074,
+                "@id": "7142a325-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.777697,
+                    43.6955692
+                ]
+            },
+            "properties": {
+                "Name": "Clipstone Court",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "36 Clipstone Crt. L6X 4J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "36 Clipstone Crt. L6X 4J5, Brampton",
+                "Latitude": 43.6955692,
+                "Longitude": -79.777697,
+                "@id": "7142a326-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7782457,
+                    43.695277
+                ]
+            },
+            "properties": {
+                "Name": "Clipstone Court",
+                "Ward": 1,
+                "BuildingType": "T/H",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "37 Clipstone Crt. L6X 4J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Paul Vicente/Rowena Santos",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "37 Clipstone Crt. L6X 4J5, Brampton",
+                "Latitude": 43.695277,
+                "Longitude": -79.7782457,
+                "@id": "7142a327-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7318956,
+                    43.6822258
+                ]
+            },
+            "properties": {
+                "Name": "Chamney Court",
+                "Ward": 3,
+                "BuildingType": "T/H",
+                "YearBuilt": "1983",
+                "OccupancyType": "Family",
+                "HalfAddress": "64 Chamney Crt.  L6W 3S1",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "64 Chamney Crt.  L6W 3S1, Brampton",
+                "Latitude": 43.6822258,
+                "Longitude": -79.7318956,
+                "@id": "7142a328-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7620387,
+                    43.6779223
+                ]
+            },
+            "properties": {
+                "Name": "McHardy Court",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "1970",
+                "OccupancyType": "Senior",
+                "HalfAddress": "53 McHardy Pl. L6Y 1Z7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Martin Medeiros / Dennis Keenan",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "53 McHardy Pl. L6Y 1Z7, Brampton",
+                "Latitude": 43.6779223,
+                "Longitude": -79.7620387,
+                "@id": "7142a329-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7616551,
+                    43.6776551
+                ]
+            },
+            "properties": {
+                "Name": "McHardy Court",
+                "Ward": 3,
+                "BuildingType": "T/H",
+                "YearBuilt": "1970",
+                "OccupancyType": "Family",
+                "HalfAddress": "101 McHardy Crt.  L6Y 1H7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Martin Medeiros /Dennis Keenan",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "101 McHardy Crt.  L6Y 1H7, Brampton",
+                "Latitude": 43.6776551,
+                "Longitude": -79.7616551,
+                "@id": "7142a32a-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7620547,
+                    43.6757982
+                ]
+            },
+            "properties": {
+                "Name": "Fair Oaks Place",
+                "Ward": 3,
+                "BuildingType": "T/H, Apt",
+                "YearBuilt": "1994",
+                "OccupancyType": "All",
+                "HalfAddress": "31 Fair Oaks Pl.  L6Y 4W9",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "31 Fair Oaks Pl.  L6Y 4W9, Brampton",
+                "Latitude": 43.6757982,
+                "Longitude": -79.7620547,
+                "@id": "7142a32b-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7238473,
+                    43.6652797
+                ]
+            },
+            "properties": {
+                "Name": "Wedgewood Court",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "1986",
+                "OccupancyType": "Family",
+                "HalfAddress": "40 County Court Blvd. L6W 3X5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Martin Medeiros /Denns Keenan",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "40 County Court Blvd. L6W 3X5, Brampton",
+                "Latitude": 43.6652797,
+                "Longitude": -79.7238473,
+                "@id": "7142a32c-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7295781,
+                    43.6610204
+                ]
+            },
+            "properties": {
+                "Name": "Fletcher's View",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1988",
+                "OccupancyType": "Seniors",
+                "HalfAddress": "4 Sir Lou Dr.  L6Y 4J7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "4 Sir Lou Dr.  L6Y 4J7, Brampton",
+                "Latitude": 43.6610204,
+                "Longitude": -79.7295781,
+                "@id": "7142a32d-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7301223,
+                    43.6605233
+                ]
+            },
+            "properties": {
+                "Name": "The Conover",
+                "Ward": 4,
+                "BuildingType": "Apt",
+                "YearBuilt": "1988",
+                "OccupancyType": "Family",
+                "HalfAddress": "6 Sir Lou Dr.  L6Y 4E8",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Martin Medeiros/ Dennis Keenan ",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "6 Sir Lou Dr.  L6Y 4E8, Brampton",
+                "Latitude": 43.6605233,
+                "Longitude": -79.7301223,
+                "@id": "7142a32e-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7325507,
+                    43.6499424
+                ]
+            },
+            "properties": {
+                "Name": "Garden Gate Circle",
+                "Ward": 4,
+                "BuildingType": "T/H, W/U",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "101 Garden Gate Cir. L6Y 4W2",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Martin Medeiros / Dennis Keenan",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "101 Garden Gate Cir. L6Y 4W2, Brampton",
+                "Latitude": 43.6499424,
+                "Longitude": -79.7325507,
+                "@id": "7142a32f-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7828935,
+                    43.6997271
+                ]
+            },
+            "properties": {
+                "Name": "Park Estates Court",
+                "Ward": 5,
+                "BuildingType": "T/H",
+                "YearBuilt": "1986",
+                "OccupancyType": "Family",
+                "HalfAddress": "1-18 Park Estates Crt. L6X 3M2",
+                "Phone": "905 790 7335",
+                "Councillor ": "C.Rowena Santos/Paul Vicente",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "1-18 Park Estates Crt. L6X 3M2, Brampton",
+                "Latitude": 43.6997271,
+                "Longitude": -79.7828935,
+                "@id": "7142a330-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7801569,
+                    43.6995317
+                ]
+            },
+            "properties": {
+                "Name": "Manorbridge",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1986",
+                "OccupancyType": "Senior",
+                "HalfAddress": "160 Murray St. L6X 3CB",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Rowena Santos/Paul Vicente",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "160 Murray St. L6X 3CB, Brampton",
+                "Latitude": 43.6995317,
+                "Longitude": -79.7801569,
+                "@id": "7142a331-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7546972,
+                    43.7266032
+                ]
+            },
+            "properties": {
+                "Name": "Newhaven Manors",
+                "Ward": 7,
+                "BuildingType": "W/U",
+                "YearBuilt": "1984",
+                "OccupancyType": "Family",
+                "HalfAddress": "2 Newhaven Manor L6S 4Y7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "2 Newhaven Manor L6S 4Y7, Brampton",
+                "Latitude": 43.7266032,
+                "Longitude": -79.7546972,
+                "@id": "7142a332-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.754786,
+                    43.7258421
+                ]
+            },
+            "properties": {
+                "Name": "Newhaven Manors",
+                "Ward": 7,
+                "BuildingType": "W/U",
+                "YearBuilt": "1984",
+                "OccupancyType": "Family",
+                "HalfAddress": "4 Newhaven Manor L6S 4Y7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "4 Newhaven Manor L6S 4Y7, Brampton",
+                "Latitude": 43.7258421,
+                "Longitude": -79.754786,
+                "@id": "7142a333-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7552419,
+                    43.7262586
+                ]
+            },
+            "properties": {
+                "Name": "Newhaven Manors",
+                "Ward": 7,
+                "BuildingType": "W/U",
+                "YearBuilt": "1984",
+                "OccupancyType": "Family",
+                "HalfAddress": "6 Newhaven Manor L6S 4Y7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "6 Newhaven Manor L6S 4Y7, Brampton",
+                "Latitude": 43.7262586,
+                "Longitude": -79.7552419,
+                "@id": "7142a334-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7556726,
+                    43.7264244
+                ]
+            },
+            "properties": {
+                "Name": "Newhaven Manors",
+                "Ward": 7,
+                "BuildingType": "W/U",
+                "YearBuilt": "1984",
+                "OccupancyType": "Family",
+                "HalfAddress": "8 Newhaven Manor L6S 4Y7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "8 Newhaven Manor L6S 4Y7, Brampton",
+                "Latitude": 43.7264244,
+                "Longitude": -79.7556726,
+                "@id": "7142a335-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7562531,
+                    43.7265751
+                ]
+            },
+            "properties": {
+                "Name": "Newhaven Manors",
+                "Ward": 7,
+                "BuildingType": "W/U",
+                "YearBuilt": "1984",
+                "OccupancyType": "Family",
+                "HalfAddress": "10 Newhaven Manor L6S 4Y7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "10 Newhaven Manor L6S 4Y7, Brampton",
+                "Latitude": 43.7265751,
+                "Longitude": -79.7562531,
+                "@id": "7142a336-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7555238,
+                    43.7270394
+                ]
+            },
+            "properties": {
+                "Name": "Newhaven Manors",
+                "Ward": 7,
+                "BuildingType": "W/U",
+                "YearBuilt": "1984",
+                "OccupancyType": "Family",
+                "HalfAddress": "12 Newhaven Manor L6S 4Y7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "12 Newhaven Manor L6S 4Y7, Brampton",
+                "Latitude": 43.7270394,
+                "Longitude": -79.7555238,
+                "@id": "7142a337-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7494518,
+                    43.7346302
+                ]
+            },
+            "properties": {
+                "Name": "Middleton Way",
+                "Ward": 7,
+                "BuildingType": "T/H",
+                "YearBuilt": "1981",
+                "OccupancyType": "Family",
+                "HalfAddress": "1-153 Middleton Way L6S 4B1",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "1-153 Middleton Way L6S 4B1, Brampton",
+                "Latitude": 43.7346302,
+                "Longitude": -79.7494518,
+                "@id": "7142a338-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7195518,
+                    43.7198111
+                ]
+            },
+            "properties": {
+                "Name": "Central Park",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1975",
+                "OccupancyType": "Senior",
+                "HalfAddress": "175 Central Park Dr.  L6T 3W7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "175 Central Park Dr.  L6T 3W7, Brampton",
+                "Latitude": 43.7198111,
+                "Longitude": -79.7195518,
+                "@id": "7142a339-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7170559,
+                    43.7190249
+                ]
+            },
+            "properties": {
+                "Name": "Chelsea Gardens",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "Family",
+                "HalfAddress": "4 Knightsbridge Rd.  L6T 5L5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "4 Knightsbridge Rd.  L6T 5L5, Brampton",
+                "Latitude": 43.7190249,
+                "Longitude": -79.7170559,
+                "@id": "7142a33a-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7174201,
+                    43.7171437
+                ]
+            },
+            "properties": {
+                "Name": "Knightsbridge",
+                "Ward": 7,
+                "BuildingType": "Apt",
+                "YearBuilt": "1979",
+                "OccupancyType": "Senior",
+                "HalfAddress": "1 Knightsbridge Rd. L6T 4B7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "1 Knightsbridge Rd. L6T 4B7, Brampton",
+                "Latitude": 43.7171437,
+                "Longitude": -79.7174201,
+                "@id": "7142a33b-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.6871672,
+                    43.7189472
+                ]
+            },
+            "properties": {
+                "Name": "Drury Crescent",
+                "Ward": 7,
+                "BuildingType": "Group Home",
+                "YearBuilt": "1990",
+                "OccupancyType": "Family",
+                "HalfAddress": "36 Drury Cres. L6T 1L2",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "36 Drury Cres. L6T 1L2, Brampton",
+                "Latitude": 43.7189472,
+                "Longitude": -79.6871672,
+                "@id": "7142a33c-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7203327,
+                    43.7342595
+                ]
+            },
+            "properties": {
+                "Name": "Graham Court",
+                "Ward": 8,
+                "BuildingType": "T/H",
+                "YearBuilt": "1987",
+                "OccupancyType": "Family",
+                "HalfAddress": "1-45 Graham Cres. L6S 5J5",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Taran Chahal/Rod Power",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Brampton",
+                "Address": "1-45 Graham Cres. L6S 5J5, Brampton",
+                "Latitude": 43.7342595,
+                "Longitude": -79.7203327,
+                "@id": "7142a33d-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.8267187,
+                    43.7355983
+                ]
+            },
+            "properties": {
+                "Name": "Snelgrove Place",
+                "Ward": 2,
+                "BuildingType": "Apt",
+                "YearBuilt": "2012",
+                "OccupancyType": "Senior ",
+                "HalfAddress": "12065 Hurontario St. N.  L6Z 4P8",
+                "Phone": null,
+                "Councillor ": "C. Michael Palleschi/Navjeet Kaur Brar",
+                "CorporationType": "Regional Builds",
+                "Mun": "Brampton",
+                "Address": "12065 Hurontario St. N.  L6Z 4P8, Brampton",
+                "Latitude": 43.7355983,
+                "Longitude": -79.8267187,
+                "@id": "7142a33e-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7313528,
+                    43.7090674
+                ]
+            },
+            "properties": {
+                "Name": "Norton Lake",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "2013",
+                "OccupancyType": "Sen.Fam",
+                "HalfAddress": "1155 Queen St. E. L6T 4E2",
+                "Phone": null,
+                "Councillor ": "C. Martin Medeiros/Dennis Keenan ",
+                "CorporationType": "Regional Builds",
+                "Mun": "Brampton",
+                "Address": "1155 Queen St. E. L6T 4E2, Brampton",
+                "Latitude": 43.7090674,
+                "Longitude": -79.7313528,
+                "@id": "7142a33f-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7585981,
+                    43.6861209
+                ]
+            },
+            "properties": {
+                "Name": "Chapelview",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "2010",
+                "OccupancyType": "Sen.Fam",
+                "HalfAddress": "16 John St.  L6W 0A4",
+                "Phone": null,
+                "Councillor ": "C. Martin Medeiros /Dennis Keenan",
+                "CorporationType": "Regional Builds",
+                "Mun": "Brampton",
+                "Address": "16 John St.  L6W 0A4, Brampton",
+                "Latitude": 43.6861209,
+                "Longitude": -79.7585981,
+                "@id": "7142a340-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7807314,
+                    43.7007971
+                ]
+            },
+            "properties": {
+                "Name": "Nance Horwood Place",
+                "Ward": 5,
+                "BuildingType": "Transitional Housing",
+                "YearBuilt": "2010",
+                "OccupancyType": "Singles",
+                "HalfAddress": "529 Main St. N. L6X 3C9",
+                "Phone": null,
+                "Councillor ": "C. Paul Vicente/Rowena Santos ",
+                "CorporationType": "Regional Builds",
+                "Mun": "Brampton",
+                "Address": "529 Main St. N. L6X 3C9, Brampton",
+                "Latitude": 43.7007971,
+                "Longitude": -79.7807314,
+                "@id": "7142a341-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -80.0640551,
+                    43.8556682
+                ]
+            },
+            "properties": {
+                "Name": "Pinnacle View",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1992",
+                "OccupancyType": "Seniors",
+                "HalfAddress": "9 McClellan Rd. L7K 2N7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Keri Parfitt",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Caledon",
+                "Address": "9 McClellan Rd. L7K 2N7, Caledon",
+                "Latitude": 43.8556682,
+                "Longitude": -80.0640551,
+                "@id": "7142a342-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.9978368,
+                    43.86382709999999
+                ]
+            },
+            "properties": {
+                "Name": "Maple Grove",
+                "Ward": 1,
+                "BuildingType": "Apt",
+                "YearBuilt": "1977",
+                "OccupancyType": "Seniors",
+                "HalfAddress": "1640 Maple Grove Rd. L7K 0Z2",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Keri Parfitt",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Caledon",
+                "Address": "1640 Maple Grove Rd. L7K 0Z2, Caledon",
+                "Latitude": 43.8638271,
+                "Longitude": -79.9978368,
+                "@id": "7142a343-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.8679887,
+                    43.8728322
+                ]
+            },
+            "properties": {
+                "Name": "Walker Road",
+                "Ward": 3,
+                "BuildingType": "Apt",
+                "YearBuilt": "1977",
+                "OccupancyType": "Seniors",
+                "HalfAddress": "20 Walker Rd. E. L7C 3K2",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Keri Parfitt",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Caledon",
+                "Address": "20 Walker Rd. E. L7C 3K2, Caledon",
+                "Latitude": 43.8728322,
+                "Longitude": -79.8679887,
+                "@id": "7142a344-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7423355,
+                    43.8815704
+                ]
+            },
+            "properties": {
+                "Name": "Riverview Terrace",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1983",
+                "OccupancyType": "Seniors",
+                "HalfAddress": "121 Glasgow Rd.  L7E 2N7",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Cosimo Napoli",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Caledon",
+                "Address": "121 Glasgow Rd.  L7E 2N7, Caledon",
+                "Latitude": 43.8815704,
+                "Longitude": -79.7423355,
+                "@id": "7142a345-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7384132,
+                    43.8766743
+                ]
+            },
+            "properties": {
+                "Name": "Jane Place",
+                "Ward": 5,
+                "BuildingType": "Apt",
+                "YearBuilt": "1970",
+                "OccupancyType": "Seniors",
+                "HalfAddress": "60 Jane St. L7E 2T1",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Cosimo Napoli",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Caledon",
+                "Address": "60 Jane St. L7E 2T1, Caledon",
+                "Latitude": 43.8766743,
+                "Longitude": -79.7384132,
+                "@id": "7142a346-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.7407986,
+                    43.8698104
+                ]
+            },
+            "properties": {
+                "Name": "Stationview Place",
+                "Ward": 5,
+                "BuildingType": "Apt,TH",
+                "YearBuilt": "1992",
+                "OccupancyType": "Sen.Fam",
+                "HalfAddress": "1-81 Stationview Pl.  L7E 1K8",
+                "Phone": "905 790 7335",
+                "Councillor ": "C. Cosimo Napoli",
+                "CorporationType": "PHC (Peel Housing Corporation)",
+                "Mun": "Caledon",
+                "Address": "1-81 Stationview Pl.  L7E 1K8, Caledon",
+                "Latitude": 43.8698104,
+                "Longitude": -79.7407986,
+                "@id": "7142a347-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -79.83201040000002,
+                    43.7570238
+                ]
+            },
+            "properties": {
+                "Name": "Mayfield Seniors ",
+                "Ward": 2,
+                "BuildingType": "Apt",
+                "YearBuilt": "2019",
+                "OccupancyType": "Seniors",
+                "HalfAddress": "12600 Kennedy Road L7C 3Y5",
+                "Phone": null,
+                "Councillor ": "C. Dave Sheen",
+                "CorporationType": "Regional Builds",
+                "Mun": "Caledon",
+                "Address": "12600 Kennedy Road L7C 3Y5, Caledon",
+                "Latitude": 43.7570238,
+                "Longitude": -79.8320104,
+                "@id": "7142a348-fe2a-11f1-a1cf-1757ef6f654e"
+            }
+        }
+    ]
+}
